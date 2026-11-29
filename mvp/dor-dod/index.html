@@ -2171,8 +2171,8 @@
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Requisitos não funcionais</strong></td>
-<td style="text-align: left;">Os RNFs aplicáveis ao incremento e ao ambiente vigente (ex.: <code>RNF02</code>, <code>RNF03</code>, <code>RNF04</code>, <code>RNF07</code>, <code>RNF13</code>, <code>RNF14</code>, <code>RNF20</code>) foram verificados contra seus critérios mensuráveis via testes automatizados ou medições locais/Staging. Requisitos exclusivos de infraestrutura produtiva (ex.: SLA 99,5% em <code>RNF18</code> ou backup em produção em <code>RNF17</code>) são avaliados na etapa de implantação (<em>Cutover</em>).</td>
-<td style="text-align: left;">Resultado de testes Vitest, medições <code>curl</code> ou inspeções vinculadas ao PR e ao card do RNF no <a href="../../requisitos/">Catálogo</a>.</td>
+<td style="text-align: left;">Cada RNF aplicável ao escopo e ao ambiente deve ser verificado contra seus critérios mensuráveis, com resultado e condições registrados. Para o RNF02, a medição deve corresponder à consulta cadastral; o <code>bcrypt</code> comprova somente o hash de senhas no RNF03; a aprovação do protótipo não comprova os critérios de usabilidade do RNF04. O RNF19 deve ser avaliado nas telas de cada incremento. Backup e restauração do RNF17 e disponibilidade mensal do RNF18 são verificados quando a infraestrutura produtiva estiver disponível, no <em>Cutover</em>.</td>
+<td style="text-align: left;">Resultados de testes e medições com ambiente e condições; inspeções e evidências vinculadas ao PR e ao card do RNF no <a href="../../requisitos/">Catálogo</a>.</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Documentação — Docs as Code</strong></td>
@@ -2240,9 +2240,24 @@
 <td style="text-align: left;">Checks <code>lint</code>, <code>tsc --noEmit</code> e <code>npm run build</code> aprovados em <code>.github/workflows/ci.yml</code> (<a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-DUOC-Finance/pull/168">PR #168</a>) e revisão por pares nos PRs <code>#167</code>, <code>#170</code> e <code>#172</code>.</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>RNFs verificáveis no incremento</strong></td>
+<td style="text-align: left;"><strong>RNF02 — desempenho da consulta cadastral</strong></td>
+<td style="text-align: center;"><strong>Pendente de verificação específica</strong></td>
+<td style="text-align: left;">Os registros existentes divergem: informam <code>0,020s</code> e <code>0,337s</code> em <code>/api/health</code>, além de <code>0,011s</code> e <code>0,055s</code> em <code>/api/rvt/contratos-ativos</code>. Esses endpoints não correspondem à consulta cadastral de colaboradores e não comprovam o limite de <code>2,0s</code>. Falta medir essa consulta e registrar ambiente, volume de dados, número de requisições e método.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>RNF03 — proteção de dados em repouso e em trânsito</strong></td>
+<td style="text-align: center;"><strong>Parcialmente verificado</strong></td>
+<td style="text-align: left;">O teste de <code>bcrypt</code> com custo <code>&gt;= 10</code> comprova o hash das senhas. Não comprova a criptografia em repouso dos demais dados pessoais e cadastrais nem a proteção do tráfego. A descrição do PR #172 menciona HTTPS, mas não apresenta evidência da verificação de TLS.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>RNF04 — usabilidade no preenchimento de apontamentos</strong></td>
+<td style="text-align: center;"><strong>Pendente de verificação</strong></td>
+<td style="text-align: left;">A Ata 06 registra a aprovação guiada do protótipo, mas não um teste da tarefa com usuários em primeiro uso. Os registros consultados não informam número de passos nem taxa de conclusão. Falta comprovar os critérios mensuráveis do RNF04.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Outros RNFs verificados no incremento</strong></td>
 <td style="text-align: center;"><strong>Atendido</strong></td>
-<td style="text-align: left;"><code>RNF02</code> (latência <code>/api/health</code> em <code>0,337s</code>, abaixo de <code>2,0s</code>), <code>RNF03</code> (<code>bcrypt</code> custo &gt;= 10 em <code>senha.util.spec.ts</code>), <code>RNF07</code> (SHA-256 + MIME real em <a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-DUOC-Finance/pull/170">PR #170</a>), <code>RNF13</code> (JWT 900s), <code>RNF14</code> (<code>RolesGuard</code> HTTP 401/403 em <a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-DUOC-Finance/pull/172">PR #172</a>) e <code>RNF20</code> (validação DTO).</td>
+<td style="text-align: left;"><code>RNF07</code> (SHA-256 + MIME real), <code>RNF13</code> (JWT 900s), <code>RNF14</code> (RBAC HTTP 401/403) e <code>RNF20</code> (validação DTO).</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Documentação — Docs as Code</strong></td>
@@ -2324,6 +2339,13 @@
 <td style="text-align: left;">Matheus Ribeiro Szervinsk</td>
 <td style="text-align: left;">Lucas Zanetti</td>
 </tr>
+<tr>
+<td style="text-align: center;"><code>2.2</code></td>
+<td style="text-align: center;">24/11/2026</td>
+<td style="text-align: left;">Revisão do critério geral de verificação dos RNFs e dos registros do Incremento 1, distinguindo evidências pendentes das verificações de Cutover.</td>
+<td style="text-align: left;">Matheus Saraiva Camargo</td>
+<td style="text-align: left;">Matheus Ribeiro Szervinsk</td>
+</tr>
 </tbody>
 </table>
 
@@ -2389,6 +2411,8 @@
         <script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
       
         <script src="../../assets/javascripts/mermaid-init.js"></script>
+      
+        <script src="../../assets/javascripts/mermaid-zoom.js"></script>
       
         <script src="../../assets/javascripts/requisitos-filter.js"></script>
       
