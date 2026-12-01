@@ -207,10 +207,3 @@ Para exigir a CI na branch `develop`, uma pessoa com permissão de administraç�
 ## 🏛️ Governança, Commits e Contribuição
 
 Para garantir a qualidade, rastreabilidade e padronização do código e da documentação, todo o time deve seguir as diretrizes do nosso [**Guia de Contribuição (CONTRIBUTING.md)**](./CONTRIBUTING.md).
-
-### Resumo das Práticas:
-- **Modelo de Branching:** Branches de trabalho a partir da `develop` (`feat/`, `fix/`, `docs/`, `infra/`, `refactor/`). Branches `main` e `develop` protegidas.
-- **Padrão de Commits:** [Conventional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0/) (`feat:`, `fix:`, `docs:`, `ci:`, `chore:`, `refactor:`).
-- **Milestones:** Utilizadas para rastrear os entregáveis das Unidades da disciplina (`Unidade 1`, `Unidade 2`, etc.).
-- **Classificação Nativa GitHub:** Campos nativos de *Type* e *Priority* do GitHub Issues/Projects.
-- **Pull Requests:** Obrigatório preencher o template institucional e obter pelo menos 1 aprovação de revisão por pares antes do merge.
