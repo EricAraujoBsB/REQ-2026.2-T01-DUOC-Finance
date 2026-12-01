@@ -1145,6 +1145,18 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#jornada-demonstravel-na-entrega-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Jornada demonstrável na Entrega 3
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Jornada demonstrável na Entrega 3">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#o-fluxo-que-precisa-funcionar-de-ponta-a-ponta" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1152,6 +1164,11 @@
       
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1318,6 +1335,17 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#revisao-da-capacidade-e-da-margem-do-plano" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Revisão da capacidade e da margem do plano
+      
+    </span>
+  </a>
   
 </li>
       
@@ -1981,6 +2009,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../governanca/atas/reuniao-08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reunião 08 (22/11) — Homologação dos Incrementos 1 e 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -2079,6 +2135,18 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#jornada-demonstravel-na-entrega-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Jornada demonstrável na Entrega 3
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Jornada demonstrável na Entrega 3">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#o-fluxo-que-precisa-funcionar-de-ponta-a-ponta" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2086,6 +2154,11 @@
       
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -2256,6 +2329,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#revisao-da-capacidade-e-da-margem-do-plano" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Revisão da capacidade e da margem do plano
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#historico-de-versao" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2302,7 +2386,7 @@
   </div>
   <div class="stat-card">
     <span class="stat-num">270 <small>horas</small></span>
-    <span class="stat-label">Capacidade Líquida (Demanda: 266,5 h)</span>
+    <span class="stat-label">Capacidade Líquida (Demanda: 266,5 h; margem: 3,5 h)</span>
   </div>
   <div class="stat-card stat-warn">
     <span class="stat-num">9 <small>RFs</small></span>
@@ -2311,7 +2395,60 @@
 </div>
 
 <hr>
-<h2 id="o-fluxo-que-precisa-funcionar-de-ponta-a-ponta">O fluxo que precisa funcionar de ponta a ponta<a class="headerlink" href="#o-fluxo-que-precisa-funcionar-de-ponta-a-ponta" title="Permanent link">¶</a></h2>
+<h2 id="jornada-demonstravel-na-entrega-3">Jornada demonstrável na Entrega 3<a class="headerlink" href="#jornada-demonstravel-na-entrega-3" title="Permanent link">¶</a></h2>
+<p>O recorte consolidado de <strong>31 RFs</strong> é o escopo planejado do MVP; ele <strong>não representa, por si só, uma jornada financeira completa já entregue</strong> na Unidade 3. Nesta entrega, a demonstração disponível hoje combina fluxos já integrados ao backend NestJS + PostgreSQL — login e controle de acesso por perfil (<strong>RBAC</strong>, <code>/api/auth/*</code>), operação de <strong>RVT</strong> (<code>/api/rvt/*</code>, quando executada com <code>VITE_USE_REMOTE_API=true</code>) e submissão/deliberação de <strong>reembolsos</strong> (<code>/api/reembolsos/*</code>) — com o <strong>cadastro de colaboradores operando em persistência local no navegador (<code>localStorage</code> + dados sintéticos)</strong>, uma vez que o endpoint <code>/api/colaboradores</code> e a entidade de colaboradores no banco ainda dependem do Ciclo 3. A execução integrada requer Docker Compose local ou Staging com PostgreSQL, backend e frontend ativos, além de contas e contratos sintéticos previamente cadastrados no banco.</p>
+<p>Os dados usados nas demonstrações e nos testes são sintéticos ou de homologação e não representam dados reais de colaboradores da DUOC. Nomes, contratos, despesas e documentos mostrados pela interface devem ser tratados como dados fictícios. As telas que operam com persistência local ou valores estáticos — como o <strong>cadastro de colaboradores</strong> (<code>localStorage</code> com <code>SEED_COLABORADORES</code>), o <strong>RVT sem <code>VITE_USE_REMOTE_API=true</code></strong> (<code>localStorage</code> com seeds) e os <strong>indicadores numéricos do Dashboard</strong> (<code>DashboardPage.tsx</code>) — precisam permanecer explicitamente identificadas durante a apresentação, sem serem confundidas com persistência integrada em banco ou operação real.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Parte da jornada</th>
+<th style="text-align: left;">Situação na Unidade 3</th>
+<th style="text-align: left;">Evidência / condição de demonstração</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Login, autenticação e RBAC (<code>RF13</code>, <code>RF14</code>, <code>RF17</code>, <code>RF18</code>, <code>RF23</code>)</td>
+<td style="text-align: left;">Disponível no Incremento 1 (<strong>integrado ao backend/PostgreSQL</strong>)</td>
+<td style="text-align: left;">Executar em Docker/Staging via <code>/api/auth/*</code> com contas sintéticas criadas no banco (<code>criar-admin-inicial.ts</code> e gestão de acessos); validar a navegação e a autorização das rotas por perfil.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Cadastro de colaboradores (<code>RF01</code>–<code>RF03</code>)</td>
+<td style="text-align: left;"><strong>Frontend demonstrável no Incremento 1 em persistência local (<code>localStorage</code>/mock); backend pendente para o Ciclo 3</strong></td>
+<td style="text-align: left;"><code>frontend/src/services/colaboradores.service.ts</code> persiste em <code>localStorage</code> (<code>duoc_finance_colaboradores_v1</code>) com 4 registros fictícios por padrão (<code>VITE_USE_REMOTE_API</code> é <code>false</code> por padrão e não há controlador <code>/api/colaboradores</code> nem tabela de colaboradores em <code>backend/prisma/schema.prisma</code>). <strong>Limites:</strong> restrito ao navegador local, sem gravação no PostgreSQL, sem compartilhamento entre sessões/dispositivos, sujeito a perda ao limpar o navegador e sem FK com usuários, RVT ou fechamento.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Apontamento de campo / RVT (<code>RF04</code>, <code>RF19</code>, <code>RF22</code>)</td>
+<td style="text-align: left;">Disponível no Incremento 1 (<strong>API <code>/api/rvt/*</code> implementada; frontend depende de <code>VITE_USE_REMOTE_API=true</code> para persistência remota</strong>)</td>
+<td style="text-align: left;">Sem <code>VITE_USE_REMOTE_API=true</code> (padrão do <code>docker-compose.yml</code>), <code>rvt.service.ts</code> usa <code>localStorage</code> (<code>duoc_finance_rvt_v1</code> + seeds) e guarda apenas metadados dos anexos (sem abrir arquivos). Com <code>VITE_USE_REMOTE_API=true</code>, persiste apontamentos e evidências no PostgreSQL/backend com rede disponível e contratos sintéticos ativos.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Deliberação e retificação de apontamentos (<code>RF32</code>, <code>RF35</code>)</td>
+<td style="text-align: left;"><strong>Avançados no Incremento 2 (API <code>/api/rvt/*</code> e telas implementadas, em validação)</strong></td>
+<td style="text-align: left;">Na retificação e na fila do gestor, exige <code>VITE_USE_REMOTE_API=true</code> para operar sobre o PostgreSQL (a aprovação administrativa em <code>/api/rvt/aprovacao</code> já chama a API diretamente); demonstrar dentro da janela de 5 dias úteis (<code>RN02</code>) e com parecer/evidências sintéticas.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Reembolsos (<code>RF07</code>, <code>RF08</code>) e adiantamentos (<code>RF28</code>, <code>RF29</code>)</td>
+<td style="text-align: left;"><strong>Reembolsos integrados ao backend (<code>/api/reembolsos/*</code>) no Incremento 2; adiantamentos ainda pendentes</strong></td>
+<td style="text-align: left;">Submissão com comprovante privado e deliberação administrativa (<code>ADMIN_FINANCEIRO</code>) rodam via API/PostgreSQL com contas e contratos sintéticos; adiantamentos (<code>RF28</code>, <code>RF29</code>) ainda não possuem rotas implementadas (exibidos como <code>"—"</code> na tela administrativa).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Fechamento financeiro (<code>RF05</code>, <code>RF06</code>)</td>
+<td style="text-align: left;">Ainda depende do Ciclo 3</td>
+<td style="text-align: left;">Não faz parte da jornada demonstrável completa desta entrega. Prévia, homologação e bloqueio não devem ser apresentados como concluídos sem evidência integrada.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Apropriação de custos (<code>RF09</code>)</td>
+<td style="text-align: left;">Ainda depende do Ciclo 3</td>
+<td style="text-align: left;">Não deve ser exibida como jornada concluída; aguarda o motor financeiro, fechamento homologado e backend necessário.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">Limite da entrega parcial</p>
+<p>O cadastro de colaboradores (<code>RF01</code>–<code>RF03</code>) está demonstrável apenas em persistência local (<code>localStorage</code>/mock) no frontend, sem controlador <code>/api/colaboradores</code> nem entidade no PostgreSQL — seu backend permanece como dependência do Ciclo 3 e não deve ser apresentado como capacidade já entregue. Deliberação e retificação de apontamentos (<code>RF32</code> e <code>RF35</code>) e reembolsos (<code>RF07</code> e <code>RF08</code>) avançaram no Incremento 2, mas fechamento financeiro (<code>RF05</code> e <code>RF06</code>), adiantamentos (<code>RF28</code> e <code>RF29</code>) e apropriação de custos (<code>RF09</code>) ainda aguardam os ciclos seguintes. Por isso, esta entrega não demonstra integralmente o fluxo cadastral, operacional e financeiro do MVP consolidado.</p>
+</div>
+<h3 id="o-fluxo-que-precisa-funcionar-de-ponta-a-ponta">O fluxo que precisa funcionar de ponta a ponta<a class="headerlink" href="#o-fluxo-que-precisa-funcionar-de-ponta-a-ponta" title="Permanent link">¶</a></h3>
 <p>O recorte do MVP foi concebido para assegurar que o fluxo operacional central da DUOC Finance funcione integralmente de ponta a ponta desde a primeira versão em produção. Essas cinco atividades são a espinha dorsal do backlog: a distribuição das histórias de cada atividade por perfil e por incremento está em <a href="#organizacao-do-backlog-por-jornada">Organização do Backlog</a>.</p>
 <div class="journey-list">
   <div class="journey-item">
@@ -2966,7 +3103,7 @@
 <li><strong>Índice VB / EC:</strong> desempata os RFs que estão no mesmo nível de dependência e no mesmo incremento.</li>
 </ol>
 <h3 id="sequencia-por-incremento">Sequência por incremento<a class="headerlink" href="#sequencia-por-incremento" title="Permanent link">¶</a></h3>
-<p>A tabela reflete o status de execução registrado em cada card do <a href="../">Catálogo Integrado de Requisitos</a>. O planejamento semanal está em <a href="../../metodologia/detalhamento-ciclos/#ciclo-1">Detalhamento dos Ciclos</a>.</p>
+<p>A tabela reflete o status de execução registrado em cada card do <a href="../">Catálogo Integrado de Requisitos</a>. O planejamento semanal está em <a href="../../metodologia/detalhamento-ciclos/#ciclo-1">Cronograma — Detalhamento de Ciclos &amp; Semanas</a>.</p>
 <table>
 <thead>
 <tr>
@@ -3316,72 +3453,58 @@
 <a id="evidencia-e-registro-da-validacao-do-mvp-com-o-cliente"></a>
 <a id="tabela-de-classificacao-e-vinculacao-dos-rnfs-ao-mvp"></a></p>
 <h2 id="registro-da-priorizacao-e-validacao-com-a-cliente">Registro da Priorização e Validação com a Cliente<a class="headerlink" href="#registro-da-priorizacao-e-validacao-com-a-cliente" title="Permanent link">¶</a></h2>
-<p>Há dois recortes de MVP com status diferentes perante a cliente. Eles não devem ser confundidos:</p>
+<p>As decisões de escopo e priorização do <strong><em>DUOC Finance</em></strong> com a cliente parceira <strong>Maria Beatryz Vieira de Sousa</strong> (Auxiliar-Administradora da DUOC) apoiam-se em três marcos rastreáveis, distinguindo o <strong>escopo preliminar (<code>24/09/2026</code>)</strong> do <strong>corte consolidado (<code>10/11/2026</code>)</strong>:</p>
+<ol>
+<li><strong>Reunião 05 (<code>24/09/2026</code>, Google Meet com gravação e transcrição — <a href="../../governanca/atas/reuniao-05/">Ata 05</a>):</strong> Maria Beatryz (participante pelo telefone de Eric Araújo, conforme errata da ata) validou a priorização apresentada de 21 RFs, deliberou diretamente sobre <code>RF11</code> (<code>D1</code>), retirada de <code>RF21</code> (<code>D2</code>), exclusão de <code>RF16</code> (<code>D3</code>), postergação de <code>RNF01</code> (<code>D4</code>) e segurança/infraestrutura (<code>D6</code>), e aprovou o escopo preliminar do MVP <strong>com ressalvas</strong> (<code>D5</code>, condicionada à revisão documental posterior e consolidação da lista pela equipe).</li>
+<li><strong>Reunião 06 (<code>02/10/2026</code>, presencial — <a href="../../governanca/atas/reuniao-06/">Ata 06</a>):</strong> Maria Beatryz aprovou sem alterações o protótipo de alta fidelidade no Figma (Colaboradores, Visão Geral, Análise de Custos e Perfis e Permissões).</li>
+<li><strong>Consolidação do corte (<code>10/11/2026</code>) e sessão de homologação dos Incrementos 1 e 2 (<code>22/11/2026</code>, Google Meet gravado — em consolidação na issue <code>#182</code>):</strong> aplicando o mesmo critério de corte aprovado na Reunião 05 (<code>VB</code> 3 e 4 no MVP; <code>VB</code> 1 e 2 no pós-MVP), a equipe consolidou a linha em <strong>31 RFs no MVP (77,5%)</strong> e <strong>9 no pós-MVP (22,5%)</strong> (40 RFs, histórias <code>US01</code>–<code>US40</code>) após incorporar <code>RF32</code>–<code>RF35</code> e decompor <code>RF33</code>/<code>RF34</code> em <code>RF37</code>–<code>RF40</code> (<code>#126</code>). Na sessão de <code>22/11/2026</code>, Maria Beatryz acompanhou a demonstração dos 4 perfis RBAC, colaboradores, RVT/homologação e reembolsos e do direcionamento do Incremento 3, declarando não identificar faltas ou dúvidas sobre o que foi apresentado (<code>00:06:52</code>), com encaminhamento da documentação consolidada e formulário complementar pelo PO para conferência final (<code>00:07:52</code>).</li>
+</ol>
+<p>Até a conferência final da lista consolidada, os quantitativos desta página (<code>31 RFs</code>, <code>18 RNFs</code>, <code>266,5 h</code> de demanda) descrevem a proposta consolidada da equipe sobre a qual dependem as características marcadas como MVP na <a href="../../visao-produto/solucao-proposta/#23-caracteristicas-do-produto-car">Solução Proposta</a>. As decisões tomadas na Reunião 05 permanecem válidas dentro do corte consolidado, conforme detalhado com data, ressalvas e efeitos operacionais abaixo:</p>
 <table>
 <thead>
 <tr>
-<th style="text-align: left;">Recorte</th>
-<th style="text-align: left;">O que contém</th>
-<th style="text-align: left;">Status perante a cliente</th>
-<th style="text-align: left;">Evidência</th>
+<th style="text-align: left;">Tópico Deliberado</th>
+<th style="text-align: left;">Decisão / Aceite com a Cliente</th>
+<th style="text-align: left;">Data e Evidência</th>
+<th style="text-align: left;">Ressalvas e Efeitos Operacionais</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><strong>Escopo preliminar</strong> (24/09/2026)</td>
-<td style="text-align: left;">Priorização de 21 RFs pela MoSCoW e pela Matriz 4×4, com 7 RFs essenciais no núcleo, mais os ajustes deliberados na sessão: inclusão do RF11, retirada do RF21, RF16 fora do MVP, RNF01 postergado e requisitos de segurança e infraestrutura obrigatórios.</td>
-<td style="text-align: left;"><strong>Aprovado com ressalvas.</strong> A ressalva foi a leitura detalhada posterior da documentação, com ajustes pontuais e consolidação da lista.</td>
-<td style="text-align: left;"><a href="../../governanca/atas/reuniao-05/#decisao-d5-mvp">Ata 05, Decisão D5</a></td>
+<td style="text-align: left;"><strong>Postergação do modo offline (<code>RNF01</code>)</strong></td>
+<td style="text-align: left;"><strong>Confirmada pela cliente:</strong> postergar a operação offline completa para o backlog evolutivo pós-MVP, adotando web app inicial (não aplicativo mobile nativo).</td>
+<td style="text-align: left;"><code>24/09/2026</code> — <a href="../../governanca/atas/reuniao-05/#decisao-d4-rnf01">Ata 05, Decisão D4</a> (<code>00:33:36</code>) e <a href="../#catalogo-nao-funcionais">Classificação dos RNFs</a>.</td>
+<td style="text-align: left;"><strong>Ressalvas:</strong> nenhuma quanto à postergação no MVP web. <strong>Efeito em campo:</strong> envio de RVT (<code>RF04</code>), evidências (<code>RF22</code>), retificações (<code>RF35</code>) e consultas remotas exigem rede ativa; o frontend mantém apenas <strong>rascunho local de formulário</strong> (<code>localStorage</code>, <code>duoc_finance_rvt_rascunho_v1</code>) contra recarga ou queda momentânea de sinal, <strong>sem fila offline nem sincronização automática em 30 s</strong>; em canteiros sem sinal, a equipe usa contingência manual e registra após restabelecer a conexão.</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Corte consolidado</strong> (10/11/2026)</td>
-<td style="text-align: left;">31 RFs no MVP e 9 no pós-MVP (40 RFs, histórias US01 a US40). Inclui RFs especificados depois da Reunião 05, como RF32 a RF35, e RF37 a RF40, resultantes da decomposição pedida na issue #126.</td>
-<td style="text-align: left;"><strong>Pendente de validação formal.</strong> A cliente ainda não aprovou formalmente esta lista. Sessão de validação planejada para 27/11/2026.</td>
-<td style="text-align: left;"><a href="../../governanca/atas/reuniao-07/#3-decisoes-tomadas">Ata 07, Decisão D2</a> e <a href="#linha-de-corte-do-mvp">Linha de Corte do MVP</a></td>
-</tr>
-</tbody>
-</table>
-<p>Por isso, os números desta página (31 RFs, 18 RNFs, 266,5 h de demanda) descrevem a <strong>proposta da equipe</strong>. Até a validação, as características marcadas como MVP na <a href="../../visao-produto/solucao-proposta/#23-caracteristicas-do-produto-car">Solução Proposta</a> e os benefícios esperados dependem desse aceite.</p>
-<p>As decisões tomadas com a cliente na Reunião 05 continuam válidas dentro do corte consolidado:</p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Decisão da Reunião 05</th>
-<th style="text-align: left;">Registro</th>
-<th style="text-align: left;">Situação no corte consolidado</th>
-<th style="text-align: left;">Evidência</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><strong>Inclusão de indicadores (RF11)</strong></td>
-<td style="text-align: left;">A cliente pediu a filtragem de custos por obra no MVP; a equipe acolheu.</td>
-<td style="text-align: left;">Mantida: RF11 no MVP.</td>
-<td style="text-align: left;"><a href="../../governanca/atas/reuniao-05/#decisao-d1-rf11">Ata 05, D1</a> e <a href="../#rf11">RF11</a></td>
+<td style="text-align: left;"><strong>Retirada do estorno automático (<code>RF21</code>) e procedimento assistido pós-fechamento</strong></td>
+<td style="text-align: left;"><strong>Retirada do <code>RF21</code> decidida pela própria cliente:</strong> Maria Beatryz esclareceu que a validação por sócios não ocorre na prática e que a responsabilidade recai internamente na rotina administrativa; o <code>RF21</code> e o <code>RNF08</code> associado (issue <code>#127</code>) saíram do MVP e deram origem ao <a href="#procedimento-operacional-de-retificacao-e-estorno-assistido-no-mvp">Procedimento Operacional Assistido</a>.</td>
+<td style="text-align: left;"><code>24/09/2026</code> — <a href="../../governanca/atas/reuniao-05/#decisao-d2-rf21">Ata 05, Decisão D2</a> (<code>00:24:26</code>; trava de edição retroativa de 5 dias úteis validada em <code>00:05:06</code>) e <a href="../#rf21">RF21</a>.</td>
+<td style="text-align: left;"><strong>Ressalvas:</strong> a execução automatizada completa do fluxo assistido de reabertura/recálculo/re-homologação depende da entrega de <code>RF05</code> e <code>RF06</code> no Ciclo 3 e de sua validação prática em UAT. <strong>Efeito após o fechamento financeiro:</strong> lotes homologados permanecem imutáveis (<em>append-only</em>), sem edição direta pelo técnico nem estorno automático em lote; ajustes exigem pedido justificado com evidência, autorização formal do <code>ADMIN_FINANCEIRO</code>, registro em trilha auditável, retificação pontual via <code>RF35</code>, nova prévia (<code>RF05</code>) e re-homologação com extrato <code>v2</code> (<code>RF06</code>).</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Estorno (RF21)</strong></td>
-<td style="text-align: left;">Retirado do MVP; correções seguem o procedimento assistido.</td>
-<td style="text-align: left;">Mantida: RF21 e o RNF08, que só se aplica a ele, no pós-MVP (issue #127).</td>
-<td style="text-align: left;"><a href="../../governanca/atas/reuniao-05/#decisao-d2-rf21">Ata 05, D2</a> e <a href="../#rf21">RF21</a></td>
+<td style="text-align: left;"><strong>Linha de corte do MVP (preliminar → 31 RFs)</strong></td>
+<td style="text-align: left;"><strong>Priorização e escopo preliminar (~21 RFs) aprovados pela cliente com ressalvas</strong> (<code>24/09/2026</code>), consolidados em <strong>31 RFs no MVP / 9 no Pós-MVP</strong> (<code>10/11/2026</code>) sob o mesmo critério de valor (<code>RF32</code>–<code>RF35</code> e decomposição <code>RF37</code>–<code>RF40</code>); entregas dos Incrementos 1 e 2 validadas sem apontamentos de falta em <code>22/11/2026</code>.</td>
+<td style="text-align: left;"><code>24/09/2026</code> (<a href="../../governanca/atas/reuniao-05/#decisao-d5-mvp">Ata 05, D5</a>, <code>00:37:50</code>), <code>02/10/2026</code> (<a href="../../governanca/atas/reuniao-06/">Ata 06</a>), <code>10/11/2026</code> (<a href="#linha-de-corte-do-mvp">Linha de Corte</a>) e <code>22/11/2026</code> (sessão gravada com a cliente, em consolidação na issue <code>#182</code>, <code>00:06:52</code>).</td>
+<td style="text-align: left;"><strong>Ressalvas:</strong> (i) na Ata 05 D5, a aprovação condicionou-se à revisão documental e consolidação da lista pela equipe; (ii) a conferência documental final da lista expandida para <code>31 RFs</code> (<code>10/11/2026</code>, encaminhada em <code>22/11/2026</code> às <code>00:07:52</code>) e o aceite dos requisitos ainda no Ciclo 3 (<code>RF05</code>, <code>RF06</code>, <code>RF09</code> e backend de colaboradores) permanecem vinculados ao UAT. <strong>Efeito no uso esperado:</strong> o corte não considera entregues requisitos do Ciclo 3 nem módulos em persistência local/mock; os 9 RFs de valor 1–2 permanecem fora do compromisso inicial.</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Exportação de auditoria (RF16)</strong></td>
-<td style="text-align: left;">Mantida fora do MVP.</td>
-<td style="text-align: left;">Mantida: RF16 no pós-MVP.</td>
-<td style="text-align: left;"><a href="../../governanca/atas/reuniao-05/#decisao-d3-rf16">Ata 05, D3</a> e <a href="../#rf16">RF16</a></td>
+<td style="text-align: left;"><strong>Inclusão de indicadores (<code>RF11</code>)</strong></td>
+<td style="text-align: left;"><strong>Aprovada a pedido da cliente:</strong> incluir a filtragem de custos por obra no escopo prioritário do MVP.</td>
+<td style="text-align: left;"><code>24/09/2026</code> — <a href="../../governanca/atas/reuniao-05/#decisao-d1-rf11">Ata 05, Decisão D1</a> (<code>00:19:39</code>); tela aprovada em <code>02/10/2026</code> (<a href="../../governanca/atas/reuniao-06/">Ata 06</a>).</td>
+<td style="text-align: left;"><strong>Ressalvas:</strong> nenhuma quanto ao escopo; a alimentação dinâmica dos indicadores depende da integração de contratos e apropriação no Ciclo 3 (o Dashboard atual exibe valores estáticos).</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Modo offline (RNF01)</strong></td>
-<td style="text-align: left;">Postergado como evolutivo.</td>
-<td style="text-align: left;">Mantida: RNF01 no pós-MVP.</td>
-<td style="text-align: left;"><a href="../../governanca/atas/reuniao-05/#decisao-d4-rnf01">Ata 05, D4</a> e <a href="../#catalogo-nao-funcionais">RNFs</a></td>
+<td style="text-align: left;"><strong>Exportação de auditoria (<code>RF16</code>)</strong></td>
+<td style="text-align: left;"><strong>Confirmada pela cliente:</strong> manter relatórios e PDFs avançados de auditoria fora do MVP (uso anual/raro).</td>
+<td style="text-align: left;"><code>24/09/2026</code> — <a href="../../governanca/atas/reuniao-05/#decisao-d3-rf16">Ata 05, Decisão D3</a> (<code>00:29:31</code>) e <a href="../#rf16">RF16</a>.</td>
+<td style="text-align: left;"><strong>Ressalvas:</strong> nenhuma; a trilha de auditoria segue gravada no banco (<code>RNF15</code>/<code>RNF16</code>), enquanto consulta e exportação (<code>RF15</code>/<code>RF16</code>) permanecem no pós-MVP.</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Segurança e infraestrutura</strong></td>
-<td style="text-align: left;">Login, RBAC, criptografia, expiração de token e backup obrigatórios no MVP.</td>
-<td style="text-align: left;">Mantida.</td>
-<td style="text-align: left;"><a href="../../governanca/atas/reuniao-05/#decisao-d6-seguranca-infraestrutura">Ata 05, D6</a> e <a href="../#catalogo-nao-funcionais">RNFs</a></td>
+<td style="text-align: left;"><strong>Confirmadas pela cliente:</strong> login, RBAC (4 perfis ratificados em <code>22/11/2026</code>), criptografia em repouso, token de 8 h, backup diário e hospedagem na Vercel (<code>finance.doc.br</code>) como obrigatórios no MVP.</td>
+<td style="text-align: left;"><code>24/09/2026</code> — <a href="../../governanca/atas/reuniao-05/#decisao-d6-seguranca-infraestrutura">Ata 05, Decisão D6</a> (<code>00:35:11</code>, <code>00:41:47</code>); 4 perfis RBAC ratificados em <code>22/11/2026</code> (issue <code>#182</code>).</td>
+<td style="text-align: left;"><strong>Ressalvas:</strong> nenhuma quanto à obrigatoriedade; a disponibilização remota depende da finalização da conexão ao banco em nuvem e deploy (registrada em <code>22/11/2026</code>).</td>
 </tr>
 </tbody>
 </table>
@@ -3419,6 +3542,18 @@
 </tr>
 </tbody>
 </table>
+<hr>
+<h2 id="revisao-da-capacidade-e-da-margem-do-plano">Revisão da capacidade e da margem do plano<a class="headerlink" href="#revisao-da-capacidade-e-da-margem-do-plano" title="Permanent link">¶</a></h2>
+<p>A página registra demanda consolidada de <strong>266,5 horas</strong> sobre capacidade líquida de <strong>270 horas</strong>, resultando em margem nominal de apenas <strong>3,5 horas</strong> (≈ 1,3% da capacidade). Essa reserva é insuficiente para assumir, sem risco, correções pós-UAT, retrabalho de integração, estabilização dos requisitos ainda em desenvolvimento, preparação do ambiente de demonstração e validação formal com a cliente.</p>
+<p>Antes da consolidação do Incremento 3, a equipe deve reservar capacidade explícita para:</p>
+<ul>
+<li>integração entre colaboradores, RVT, reembolsos, fechamento e apropriação;</li>
+<li>correções dos fluxos de <code>RF32</code> e <code>RF35</code> e implementação do backend de colaboradores;</li>
+<li>implementação e testes de <code>RF05</code>, <code>RF06</code> e <code>RF09</code>;</li>
+<li>execução da UAT, correções priorizadas e registro do aceite;</li>
+<li>conferência documental final da lista consolidada de <code>31 RFs</code> e verificação prática do procedimento assistido pós-fechamento no UAT do Ciclo 3 (preservando as decisões já confirmadas na Ata 05 sobre modo offline e retirada do <code>RF21</code>).</li>
+</ul>
+<p>Os itens restantes devem ser reordenados pela ordem de risco e, caso a margem de <code>3,5 horas</code> não comporte integração, correções e UAT, qualquer ajuste adicional de escopo frente à linha consolidada de <code>31 RFs</code> deve ser formalmente acordado com a cliente antes de incorporar trabalho fora da capacidade atual.</p>
 <hr>
 <h2 id="historico-de-versao">Histórico de Versão<a class="headerlink" href="#historico-de-versao" title="Permanent link">¶</a></h2>
 <table>
@@ -3465,6 +3600,27 @@
 <td style="text-align: center;">25/11/2026</td>
 <td style="text-align: left;">Separação entre o escopo preliminar aprovado com ressalvas (Ata 05, D5) e o corte consolidado de 31 RFs pendente de validação formal (Ata 07, D2), com o status visível no resumo, no fluxo e na composição do escopo; situação das decisões D1 a D4 e D6 no corte consolidado; seção com os efeitos das issues #126 e #127; TR-03 e jornada de fechamento descritos como fechamento quinzenal de diárias técnicas e comissões contratuais simplificadas, sem folha CLT (FB-19).</td>
 <td style="text-align: left;">Paulo Nery</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;"><code>4.2</code></td>
+<td style="text-align: center;">27/11/2026</td>
+<td style="text-align: left;">Atualização da jornada demonstrável da Unidade 3, separação das dependências do Ciclo 3, registro das validações pendentes com a cliente e revisão da margem de 3,5 horas sobre a capacidade planejada.</td>
+<td style="text-align: left;">Equipe Cascata Ágil</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;"><code>4.3</code></td>
+<td style="text-align: center;">29/11/2026</td>
+<td style="text-align: left;">Correção da jornada demonstrável para refletir a persistência local (<code>localStorage</code>/mock) de colaboradores e seus limites, o uso de <code>VITE_USE_REMOTE_API=true</code> no RVT e o estado real das rotas integradas no backend.</td>
+<td style="text-align: left;">Giovana Ferreira</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: center;"><code>4.4</code></td>
+<td style="text-align: center;">29/11/2026</td>
+<td style="text-align: left;">Restauração e detalhamento das decisões validadas com a cliente na Ata 05 (<code>24/09/2026</code>), Ata 06 (<code>02/10/2026</code>) e sessão de homologação de <code>22/11/2026</code> (<code>#182</code>), com data, ressalvas e efeitos sobre campo e correções pós-fechamento.</td>
+<td style="text-align: left;">Giovana Ferreira</td>
 <td style="text-align: left;">—</td>
 </tr>
 </tbody>
